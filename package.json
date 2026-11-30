@@ -1,0 +1,13 @@
+{
+  "name": "gt-bot",
+  "version": "3.0.0",
+  "description": "GT BOT - Private Prank Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.3.2"
+  }
+}
